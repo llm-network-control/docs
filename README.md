@@ -16,13 +16,13 @@
 ## Примеры использования
 
 ### Получение списка доступных роутеров
-![Routers List](examples/step-1-routers-list.png)
+<img src="examples/step-1-routers-list.png" width="500"/>
 
 ### Получение информации о конкретном устройстве
-![Router Info](examples/step-2-router-info.png)
+<img src="examples/step-2-router-info.png" width="500"/>
 
 ### Прочие сценарии взаимодействия с системой
-![Other](examples/step-3-other.png)
+<img src="examples/step-3-other.png" width="500"/>
 
 ---
 
